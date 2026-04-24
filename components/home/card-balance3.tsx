@@ -19,11 +19,11 @@ export const CardBalance3 = () => {
                <Community />
                <Flex direction={'column'}>
                   <Text span css={{color: 'white'}}>
-                     Balance Insurance
+                     訂單狀態統計   
                   </Text>
-                  <Text span css={{color: 'white'}} size={'$xs'}>
+                  {/* <Text span css={{color: 'white'}} size={'$xs'}>
                      1311 Cars
-                  </Text>
+                  </Text> */}
                </Flex>
             </Flex>
             <Flex css={{gap: '$6', py: '$4'}} align={'center'}>
@@ -39,7 +39,7 @@ export const CardBalance3 = () => {
                   + 4.5%
                </Text>
             </Flex>
-            <Flex css={{gap: '$12'}} align={'center'}>
+            {/* <Flex css={{gap: '$12'}} align={'center'}>
                <Box>
                   <Text
                      span
@@ -79,7 +79,7 @@ export const CardBalance3 = () => {
                      125 VIP
                   </Text>
                </Box>
-            </Flex>
+            </Flex> */}
          </Card.Body>
       </Card>
    );

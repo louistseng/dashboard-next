@@ -85,7 +85,7 @@ export const Content = () => (
                      },
                   }}
                >
-                  Statistics
+                  狀態
                </Text>
                <Box
                   css={{

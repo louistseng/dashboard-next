@@ -49,7 +49,7 @@ export const SidebarWrapper = () => {
             >
                <Sidebar.Body className="body sidebar">
                   <SidebarItem
-                     title="Home"
+                     title="主頁"
                      icon={<HomeIcon />}
                      isActive={router.pathname === '/'}
                      href="/"
@@ -57,34 +57,28 @@ export const SidebarWrapper = () => {
                   <SidebarMenu title="Main Menu">
                      <SidebarItem
                         isActive={router.pathname === '/accounts'}
-                        title="Accounts"
+                        title="訂單主表"
                         icon={<AccountsIcon />}
                         href="accounts"
                      />
                      <SidebarItem
                         isActive={router.pathname === '/payments'}
-                        title="Payments"
+                        title="訂單明細表"
                         icon={<PaymentsIcon />}
                      />
-                     <CollapseItems
-                        icon={<BalanceIcon />}
-                        items={['Banks Accounts', 'Credit Cards', 'Loans']}
-                        title="Balances"
-                     />
-
                      <SidebarItem
                         isActive={router.pathname === '/customers'}
-                        title="Customers"
+                        title="商品資料表"
                         icon={<CustomersIcon />}
                      />
                      <SidebarItem
                         isActive={router.pathname === '/products'}
-                        title="Products"
+                        title="客戶資料表"
                         icon={<ProductsIcon />}
                      />
                      <SidebarItem
                         isActive={router.pathname === '/reports'}
-                        title="Reports"
+                        title="訂單流程"
                         icon={<ReportsIcon />}
                      />
                   </SidebarMenu>
