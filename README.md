@@ -2,9 +2,6 @@
 
 ```
 ## For Run
-
-Install dependencies
-
     
 ```bash
 npm install
